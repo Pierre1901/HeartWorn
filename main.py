@@ -2,7 +2,7 @@
 import pygame
 import sys
 
-from scenes.battle_scene import BattleScene
+from game.scenes.battle_scene import BattleScene
 
 pygame.init()
 
